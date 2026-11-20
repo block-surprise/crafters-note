@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="試練の間のイメージ">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#16222e"/>
+      <stop offset="1" stop-color="#2a4d69"/>
+    </linearGradient>
+    <linearGradient id="copper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e08a4c"/>
+      <stop offset="1" stop-color="#b05f2a"/>
+    </linearGradient>
+    <linearGradient id="flame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd76a"/>
+      <stop offset="1" stop-color="#ff7b2e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <!-- tuff brick wall pattern -->
+  <g fill="#4a4238" opacity="0.55">
+    <rect x="0" y="470" width="150" height="52"/><rect x="160" y="470" width="150" height="52"/><rect x="320" y="470" width="150" height="52"/><rect x="480" y="470" width="150" height="52"/><rect x="640" y="470" width="150" height="52"/><rect x="800" y="470" width="150" height="52"/><rect x="960" y="470" width="150" height="52"/><rect x="1120" y="470" width="80" height="52"/>
+    <rect x="-75" y="532" width="150" height="52"/><rect x="85" y="532" width="150" height="52"/><rect x="245" y="532" width="150" height="52"/><rect x="405" y="532" width="150" height="52"/><rect x="565" y="532" width="150" height="52"/><rect x="725" y="532" width="150" height="52"/><rect x="885" y="532" width="150" height="52"/><rect x="1045" y="532" width="155" height="52"/>
+  </g>
+  <rect x="0" y="584" width="1200" height="46" fill="#33291f"/>
+  <!-- oxidized copper pillars -->
+  <g>
+    <rect x="120" y="120" width="90" height="350" fill="#4f9d8f"/>
+    <rect x="120" y="120" width="90" height="26" fill="#6fc2b2"/>
+    <rect x="990" y="120" width="90" height="350" fill="#4f9d8f"/>
+    <rect x="990" y="120" width="90" height="26" fill="#6fc2b2"/>
+    <rect x="90" y="86" width="150" height="34" fill="#3d7f73"/>
+    <rect x="960" y="86" width="150" height="34" fill="#3d7f73"/>
+  </g>
+  <!-- trial spawner -->
+  <g>
+    <rect x="330" y="250" width="180" height="180" rx="10" fill="#232a31"/>
+    <rect x="330" y="250" width="180" height="180" rx="10" fill="none" stroke="#59636d" stroke-width="10"/>
+    <line x1="330" y1="310" x2="510" y2="310" stroke="#59636d" stroke-width="8"/>
+    <line x1="330" y1="370" x2="510" y2="370" stroke="#59636d" stroke-width="8"/>
+    <line x1="390" y1="250" x2="390" y2="430" stroke="#59636d" stroke-width="8"/>
+    <line x1="450" y1="250" x2="450" y2="430" stroke="#59636d" stroke-width="8"/>
+    <path d="M420 400 C 385 355, 405 325, 420 285 C 435 325, 455 355, 420 400 Z" fill="url(#flame)"/>
+    <circle cx="420" cy="368" r="13" fill="#fff3b0"/>
+  </g>
+  <!-- vault -->
+  <g>
+    <rect x="690" y="250" width="180" height="180" rx="14" fill="url(#copper)"/>
+    <rect x="690" y="250" width="180" height="180" rx="14" fill="none" stroke="#7a3f16" stroke-width="8"/>
+    <circle cx="780" cy="318" r="30" fill="#3a3f45"/>
+    <circle cx="780" cy="318" r="17" fill="#12161a"/>
+    <rect x="772" y="318" width="16" height="42" rx="8" fill="#12161a"/>
+    <circle cx="726" cy="392" r="9" fill="#7a3f16"/>
+    <circle cx="834" cy="392" r="9" fill="#7a3f16"/>
+  </g>
+  <!-- trial key -->
+  <g transform="rotate(24 600 180)">
+    <circle cx="600" cy="140" r="34" fill="none" stroke="#f2c14e" stroke-width="16"/>
+    <rect x="592" y="168" width="16" height="92" fill="#f2c14e"/>
+    <rect x="592" y="216" width="34" height="14" fill="#f2c14e"/>
+    <rect x="592" y="242" width="28" height="14" fill="#f2c14e"/>
+  </g>
+  <!-- breeze wind swirls -->
+  <g fill="none" stroke="#bfe6ef" stroke-width="10" stroke-linecap="round" opacity="0.9">
+    <path d="M180 220 q60 -34 118 -6 q-44 8 -58 34"/>
+    <path d="M902 220 q60 -34 118 -6 q-44 8 -58 34"/>
+  </g>
+  <text x="600" y="70" text-anchor="middle" font-family="sans-serif" font-size="44" font-weight="bold" fill="#ffffff" letter-spacing="6">TRIAL CHAMBERS</text>
+</svg>
